@@ -1,0 +1,3 @@
+﻿  Main.cpp
+D:\Github\From school\files\KursGameOfLife\KursGameOfLife\Main.cpp(111,53): warning C4244: аргумент: преобразование "__int64" в "int", возможна потеря данных
+  KursGameOfLife.vcxproj -> D:\Github\From school\files\KursGameOfLife\x64\Debug\KursGameOfLife.exe
